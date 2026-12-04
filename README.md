@@ -12,7 +12,7 @@
 
 <img src="./assets/titles/about.svg" width="100%" alt="About Me"/>
 
-<img src="./assets/about.svg" width="100%" alt="class Pariwartan(FullStackDeveloper): Python, Django, DRF, Laravel on the backend; React, Next.js, TypeScript, Tailwind on the frontend."/>
+<img src="./assets/about.svg" width="100%" alt="Portrait of Pariwartan beside a terminal: Python, Django, DRF, Laravel on the backend; React, Next.js, TypeScript, Tailwind on the frontend."/>
 
 <br/>
 

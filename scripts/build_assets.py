@@ -166,9 +166,10 @@ def developer():
 <radialGradient id="halo"><stop offset="0" stop-color="{P['gold']}" stop-opacity=".35"/>
   <stop offset=".55" stop-color="{P['violet']}" stop-opacity=".12"/><stop offset="1" stop-color="{P['violet']}" stop-opacity="0"/></radialGradient>
 <radialGradient id="screen"><stop offset="0" stop-color="{P['cyan']}" stop-opacity=".45"/><stop offset="1" stop-color="{P['cyan']}" stop-opacity="0"/></radialGradient>
-<linearGradient id="blazer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b3a5e"/><stop offset="1" stop-color="#5a1f3a"/></linearGradient>
+<linearGradient id="blazer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34457a"/><stop offset="1" stop-color="#151c3d"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2f45"/><stop offset=".5" stop-color="#0d0f1c"/><stop offset="1" stop-color="#1c2033"/></linearGradient>
 <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d4380"/><stop offset="1" stop-color="#20244a"/></linearGradient>
-<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c09a"/><stop offset="1" stop-color="#e2a982"/></linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5cba8"/><stop offset="1" stop-color="#e8b18c"/></linearGradient>
 <mask id="crescent"><rect width="400" height="460" fill="#fff"/><circle cx="200" cy="262" r="112" fill="#000"/></mask>"""
     css = """
 .bob{animation:bob 6s ease-in-out infinite}
@@ -204,8 +205,9 @@ def developer():
   <path d="M138,345 C136,270 148,226 176,210 L224,210 C252,226 264,270 262,345 Z" fill="url(#blazer)"/>
   <path d="M179,212 L221,212 L214,345 L186,345 Z" fill="#f6f7fc"/>
   <circle cx="200" cy="246" r="2.2" fill="#c9cde0"/><circle cx="200" cy="268" r="2.2" fill="#c9cde0"/>
-  <path d="M177,214 L194,262 L186,312 L166,240 Z" fill="#511b33"/>
-  <path d="M223,214 L206,262 L214,312 L234,240 Z" fill="#511b33"/>
+  <path d="M177,214 L194,262 L186,312 L166,240 Z" fill="#10152e"/>
+  <path d="M223,214 L206,262 L214,312 L234,240 Z" fill="#10152e"/>
+  <path d="M222,252 L246,246" stroke="#0a0d20" stroke-width="4" stroke-linecap="round"/>
   <rect x="188" y="188" width="24" height="26" rx="8" fill="#d99f79"/>
   <path d="M184,205 L200,224 L176,230 Z" fill="#fff" stroke="#d6d9ea" stroke-width="1"/>
   <path d="M216,205 L200,224 L224,230 Z" fill="#fff" stroke="#d6d9ea" stroke-width="1"/>
@@ -223,21 +225,32 @@ def developer():
   <g class="hr"><circle cx="250" cy="324" r="10.5" fill="url(#skin)"/></g>
   <!-- head -->
   <g class="head">
-    <ellipse cx="153" cy="152" rx="7.5" ry="11" fill="#e2a682"/><ellipse cx="247" cy="152" rx="7.5" ry="11" fill="#e2a682"/>
+    <ellipse cx="153" cy="152" rx="7.5" ry="11" fill="#e8b08c"/><ellipse cx="247" cy="152" rx="7.5" ry="11" fill="#e8b08c"/>
+    <circle cx="248" cy="161" r="2.6" fill="#0d0d14"/>
     <ellipse cx="200" cy="150" rx="47" ry="51" fill="url(#skin)"/>
-    <path d="M156,158 C158,196 180,205 200,205 C220,205 242,196 244,158 C238,182 222,193 200,193 C178,193 162,182 156,158 Z" fill="#2a1d1a" opacity=".3"/>
-    <ellipse cx="171" cy="168" rx="7" ry="4" fill="#f29b8a" opacity=".35"/><ellipse cx="229" cy="168" rx="7" ry="4" fill="#f29b8a" opacity=".35"/>
-    <path d="M150,152 C143,124 148,100 164,88 C170,74 188,64 210,64 C232,65 248,76 253,96 C257,114 255,134 249,152 C246,138 241,127 233,120 C225,112 213,107 200,108 C186,109 172,114 163,126 C157,134 153,143 150,152 Z" fill="#15141c"/>
-    <path d="M160,104 C164,84 180,70 202,68 C188,76 180,88 178,100 Z" fill="#26253a"/>
-    <path d="M182,82 Q206,68 236,78" stroke="#3b3b5c" stroke-width="3" fill="none" stroke-linecap="round" opacity=".85"/>
-    <path d="M196,92 Q218,82 242,92" stroke="#2c2c45" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".8"/>
+    <!-- faded sides -->
+    <path d="M150,150 C148,132 150,116 158,104 L166,112 C160,124 157,138 156,152 Z" fill="#3a3340" opacity=".55"/>
+    <path d="M250,150 C252,132 250,116 242,104 L234,112 C240,124 243,138 244,152 Z" fill="#3a3340" opacity=".55"/>
+    <!-- full short beard + goatee -->
+    <path d="M153,150 C152,184 172,212 200,213 C228,212 248,184 247,150 C243,166 236,176 226,182 C220,174 210,171 200,172 C190,171 180,174 174,182 C164,176 157,166 153,150 Z" fill="#231816" opacity=".88"/>
+    <path d="M190,190 Q200,200 210,190 L208,203 Q200,207 192,203 Z" fill="#231816" opacity=".6"/>
+    <ellipse cx="171" cy="163" rx="6" ry="3.5" fill="#f29b8a" opacity=".3"/><ellipse cx="229" cy="163" rx="6" ry="3.5" fill="#f29b8a" opacity=".3"/>
+    <!-- textured short top -->
+    <path d="M153,130 C151,100 170,78 200,77 C230,78 249,100 247,130 C241,119 230,113 216,114 C206,108 190,109 180,115 C168,117 158,122 153,130 Z" fill="#15141c"/>
+    <path d="M166,112 l7,-8 M180,107 l6,-8 M195,104 l5,-8 M210,105 l4,-8 M225,108 l3,-8 M236,114 l2,-7" stroke="#34334c" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- sunglasses resting on the head -->
+    <path d="M160,92 Q200,74 240,92" stroke="#0d0f1c" stroke-width="3" fill="none"/>
+    <rect x="164" y="74" width="30" height="17" rx="8" fill="url(#shade)" stroke="#0a0b14" stroke-width="2"/>
+    <rect x="206" y="74" width="30" height="17" rx="8" fill="url(#shade)" stroke="#0a0b14" stroke-width="2"/>
+    <path d="M194,81 Q200,77 206,81" stroke="#0a0b14" stroke-width="2.5" fill="none"/>
+    <path d="M169,79 l8,0 M211,79 l8,0" stroke="{P['cyan']}" stroke-width="2" stroke-linecap="round" opacity=".7"/>
     <path d="M169,133 Q181,125 193,131" stroke="#1b1414" stroke-width="5" fill="none" stroke-linecap="round"/>
     <path d="M207,131 Q219,125 231,133" stroke="#1b1414" stroke-width="5" fill="none" stroke-linecap="round"/>
     <g class="eye"><ellipse cx="181" cy="147" rx="5.2" ry="6.4" fill="#1b1414"/><circle cx="183" cy="144.5" r="1.7" fill="#fff"/></g>
     <g class="eye"><ellipse cx="219" cy="147" rx="5.2" ry="6.4" fill="#1b1414"/><circle cx="221" cy="144.5" r="1.7" fill="#fff"/></g>
     <path d="M200,152 Q195.5,167 202,168" stroke="#c98a66" stroke-width="2" fill="none" stroke-linecap="round"/>
-    <path d="M185,177 C191,172.5 197,173 200,175.5 C203,173 209,172.5 215,177 C209,179 204,179 200,178 C196,179 191,179 185,177 Z" fill="#241817" opacity=".85"/>
-    <path d="M189,184 Q200,194 211,184" stroke="#7a3b2e" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M182,179 C189,172 197,172.5 200,175.5 C203,172.5 211,172 218,179 C210,179.5 204,179 200,178.5 C196,179 190,179.5 182,179 Z" fill="#1c1312"/>
+    <path d="M190,185 Q200,192 210,185" stroke="#a65a4a" stroke-width="3" fill="none" stroke-linecap="round"/>
   </g>
   <!-- crescent moon cradle (front rim) -->
   <g mask="url(#crescent)">
@@ -345,6 +358,13 @@ def header():
 
 
 # ────────────────────────────── terminal ─────────────────────────────
+def portrait_data_uri():
+    """The illustrated photo, embedded so it renders inside the SVG on GitHub."""
+    import base64
+    data = (OUT / "src" / "portrait.webp").read_bytes()
+    return "data:image/webp;base64," + base64.b64encode(data).decode()
+
+
 def terminal():
     W, H = 1200, 470
     rng = random.Random(11)
@@ -375,7 +395,9 @@ def terminal():
         [(">>> ", C), ("Pariwartan", C), ("().", M), ("say_hi", A), ("()", M)],
         [("'Namaste! Let us build something that lights up the sky.'", G)],
     ]
-    X0, Y0, LH, FS, CW = 70, 122, 31, 19, 11.6
+    WX, WY = 400, 30                      # terminal window origin (portrait sits on the left)
+    WW, WH = W - WX - 40, H - 60
+    X0, Y0, LH, FS, CW = WX + 30, 112, 29, 16.5, 10.1
     cycle, t = 22.0, 0.6
     rows, covers, kf = [], [], []
     for i, toks in enumerate(lines):
@@ -394,21 +416,38 @@ def terminal():
         )
         covers.append(f'<rect class="cover c{i}" x="{X0 - 4}" y="{y - FS - 4}" width="{width:.0f}" height="{LH}" fill="{P["card"]}"/>')
     ycur = Y0 + len(lines) * LH
-    defs = sky_defs(W, H) + f'<clipPath id="win"><rect x="40" y="62" width="{W - 80}" height="{H - 92}"/></clipPath>'
+    kf.append("""
+.orbit{transform-origin:200px 200px;animation:spin 26s linear infinite}
+.orbit2{transform-origin:200px 200px;animation:spin 40s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring{animation:glowp 4s ease-in-out infinite}
+@keyframes glowp{0%,100%{opacity:.6}50%{opacity:1}}""")
+    photo = portrait_data_uri()
+    defs = sky_defs(W, H) + f"""<clipPath id="win"><rect x="{WX}" y="{WY + 32}" width="{WW}" height="{WH - 32}"/></clipPath>
+<clipPath id="face"><circle cx="200" cy="200" r="128"/></clipPath>"""
     body = f"""
 <g clip-path="url(#round)">
 <rect width="{W}" height="{H}" fill="url(#sky)"/>
-{nebula([(150, 80, 220, 90, '#6d28d9', .35), (1080, 400, 240, 90, '#0891b2', .3)])}
+{nebula([(200, 200, 200, 160, '#6d28d9', .45), (1080, 400, 240, 90, '#0891b2', .3)])}
 {stars(rng, 90, W, H - 6)}
 {shooting([(60, -10, 1.5, 12, 120), (720, -20, 7.0, 13, 150)])}
-<rect x="40" y="30" width="{W - 80}" height="{H - 60}" rx="16" fill="{P['card']}" stroke="{P['line']}" stroke-width="1.5"/>
-<path d="M40,46 a16,16 0 0 1 16,-16 h{W - 112} a16,16 0 0 1 16,16 v16 h-{W - 80} Z" fill="#11173f"/>
-<circle cx="68" cy="47" r="6.5" fill="#ff6b81"/><circle cx="90" cy="47" r="6.5" fill="{P['gold']}"/><circle cx="112" cy="47" r="6.5" fill="#86efac"/>
-<text x="{W / 2}" y="52" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{P['muted']}">pariwartan@pokhara: ~/about</text>
+<!-- portrait -->
+<circle class="ring" cx="200" cy="200" r="137" fill="none" stroke="url(#bar)" stroke-width="4" filter="url(#glow)"/>
+<image href="{photo}" x="72" y="72" width="256" height="256" clip-path="url(#face)" preserveAspectRatio="xMidYMid slice"/>
+<g class="orbit"><circle cx="200" cy="200" r="156" fill="none" stroke="{P['violet']}" stroke-opacity=".45" stroke-dasharray="2 7"/>
+  <circle cx="200" cy="44" r="6" fill="{P['gold']}" filter="url(#glow)"/></g>
+<g class="orbit2"><circle cx="356" cy="200" r="4" fill="{P['cyan']}" filter="url(#glow)"/><circle cx="90" cy="310" r="3" fill="{P['pink']}"/></g>
+<text x="200" y="398" text-anchor="middle" font-family="{SANS}" font-size="26" font-weight="800" fill="{P['text']}">{PROFILE['first']} {PROFILE['last']}</text>
+<text x="200" y="426" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{P['muted']}">Full-Stack Developer · <tspan fill="{P['pink']}">{PROFILE['location'].split(',')[0]}</tspan></text>
+<!-- terminal -->
+<rect x="{WX}" y="{WY}" width="{WW}" height="{WH}" rx="16" fill="{P['card']}" stroke="{P['line']}" stroke-width="1.5"/>
+<path d="M{WX},{WY + 16} a16,16 0 0 1 16,-16 h{WW - 32} a16,16 0 0 1 16,16 v16 h-{WW} Z" fill="#11173f"/>
+<circle cx="{WX + 28}" cy="{WY + 17}" r="6.5" fill="#ff6b81"/><circle cx="{WX + 50}" cy="{WY + 17}" r="6.5" fill="{P['gold']}"/><circle cx="{WX + 72}" cy="{WY + 17}" r="6.5" fill="#86efac"/>
+<text x="{WX + WW / 2}" y="{WY + 22}" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{P['muted']}">pariwartan@pokhara: ~/about</text>
 <g font-family="{MONO}" font-size="{FS}">{''.join(rows)}</g>
 <g clip-path="url(#win)">{''.join(covers)}</g>
 <text x="{X0}" y="{ycur}" font-family="{MONO}" font-size="{FS}" fill="{C}">$ </text>
-<rect class="blink" x="{X0 + 24}" y="{ycur - 17}" width="11" height="21" fill="{C}"/>
+<rect class="blink" x="{X0 + 21}" y="{ycur - 15}" width="10" height="19" fill="{C}"/>
 </g>
 <rect x=".75" y=".75" width="{W - 1.5}" height="{H - 1.5}" rx="22" fill="none" stroke="{P['line']}" stroke-width="1.5"/>
 """
