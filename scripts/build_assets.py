@@ -285,7 +285,7 @@ def mountains(back_fill, front_fill, snow="#c9c7ff"):
 def header():
     W, H = 1200, 480
     rng = random.Random(7)
-    dd, dcss, dbody = developer()
+    dd, dcss, dbody = moon_photo()
     fcss, fall = falling(rng, 55, W, H)
     back, cap, front, mtn = mountains("url(#mback)", "#080920")
     roles = "".join(
@@ -358,6 +358,31 @@ def header():
 
 
 # ────────────────────────────── terminal ─────────────────────────────
+def cutout_data_uri():
+    """Background-removed illustration (made from assets/src/portrait-full.webp)."""
+    import base64
+    return "data:image/webp;base64," + base64.b64encode((OUT / "src" / "cutout.webp").read_bytes()).decode()
+
+
+def moon_photo():
+    """The uploaded illustration rising out of the crescent moon (400x440 space)."""
+    dd, dcss, dbody = developer()
+    head, rest = dbody.split("<!-- body -->", 1)
+    _, moon = rest.split("<!-- crescent moon cradle (front rim) -->", 1)
+    defs = dd + f"""
+<filter id="rim" x="-20%" y="-20%" width="140%" height="140%">
+  <feMorphology in="SourceAlpha" operator="dilate" radius="2.5" result="d"/>
+  <feFlood flood-color="{P['violet']}" flood-opacity=".95"/><feComposite in2="d" operator="in" result="c"/>
+  <feGaussianBlur in="c" stdDeviation="5" result="g"/>
+  <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<linearGradient id="fadeg" x1="0" y1="0" x2="0" y2="1"><stop offset=".72" stop-color="#fff"/><stop offset=".97" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="fade"><rect x="0" y="0" width="400" height="358" fill="url(#fadeg)"/></mask>"""
+    img = (f'<g mask="url(#fade)"><image href="{cutout_data_uri()}" x="68" y="58" width="264" height="300" '
+           f'preserveAspectRatio="xMidYMax meet" filter="url(#rim)"/></g>')
+    return defs, dcss, head + img + "<!-- crescent moon cradle (front rim) -->" + moon
+
+
 def portrait_data_uri():
     """The illustrated photo, embedded so it renders inside the SVG on GitHub."""
     import base64
