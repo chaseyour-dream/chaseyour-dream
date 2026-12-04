@@ -14,7 +14,7 @@
 
 <img src="./assets/titles/about.svg" width="100%" alt="01 · About Me"/>
 
-<img src="./assets/about.svg" width="100%" alt="Portrait of Pariwartan beside a terminal. BIM graduate (Tribhuvan University, CGPA 3.84, National Rank 2), ICT Helpdesk at UNDP and freelance full-stack developer working with Python, Django, DRF, Laravel, React and Next.js."/>
+<img src="./assets/about.svg" width="100%" alt="Portrait of Pariwartan beside a terminal. BIM graduate (Tribhuvan University, CGPA 3.84; National Rank 2 in the Semester III exam), ICT Helpdesk at UNDP and freelance full-stack developer working with Python, Django, DRF, Laravel, React and Next.js."/>
 
 <p align="center">
   Bachelor of Information Management graduate combining <b>full-stack development</b> (Python, Django, React, Next.js)
@@ -24,7 +24,7 @@
 
 <img src="./assets/titles/impact.svg" width="100%" alt="02 · Impact"/>
 
-<img src="./assets/impact.svg" width="100%" alt="12+ web systems shipped, 8+ clients, 40+ REST endpoints, CGPA 3.84 with National Rank 2, 20+ endpoints supported, 2 Zenodo publications"/>
+<img src="./assets/impact.svg" width="100%" alt="12+ web systems shipped, 8+ clients, 40+ REST endpoints, overall CGPA 3.84, 20+ endpoints supported, 2 Zenodo publications"/>
 
 <br/>
 

@@ -63,7 +63,7 @@ EXPERIENCE = [
 ]
 
 AWARDS = [
-    ("National Rank 2", "TU BIM Semester III examination", "#fde68a"),
+    ("National Rank 2 · Sem III", "TU BIM Semester III exam · SGPA 3.99", "#fde68a"),
     ("Hult Prize Global Summit", "Represented Nepal · Bangkok, Jun 2024", "#8ec5ff"),
     ("Hult Prize OnCampus Winner", "Hult Prize Foundation · Feb 2024", "#a9b8ff"),
     ("JCI Big Idea Winner", "Team BrewCycle · 1st Runner-Up NTHMC", "#9fe3c8"),
@@ -80,7 +80,7 @@ LEADERSHIP = [
 
 IMPACT = [
     ("12+", "web systems shipped"), ("8+", "clients served"), ("40+", "REST endpoints"),
-    ("3.84", "CGPA · Rank 2 in Nepal"), ("20+", "endpoints supported"), ("2", "Zenodo publications"),
+    ("3.84", "overall CGPA · BIM"), ("20+", "endpoints supported"), ("2", "Zenodo publications"),
 ]
 
 TOOLKIT = [
@@ -458,7 +458,7 @@ def terminal():
         [("$ ", C), ("cat ", T), ("about_me.py", A)],
         [("class ", K), ("Pariwartan", C), ("(", M), ("FullStackDeveloper", C), ("):", M)],
         attr("home", "Pokhara, Nepal"),
-        attr("degree", "BIM · TU · CGPA 3.84 · Rank 2"),
+        attr("degree", "BIM · TU · CGPA 3.84"),
         attr("now", "ICT Helpdesk @ UNDP + freelance dev"),
         attr("backend", ["Python", "Django", "DRF", "Laravel"]),
         attr("frontend", ["React", "Next.js", "JavaScript"]),
