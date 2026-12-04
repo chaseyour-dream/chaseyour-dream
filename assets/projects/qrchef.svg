@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="QR Chef — Scan-to-order restaurant platform: digital menus, table orders and payments in seconds.">
+<title>QR Chef — Scan-to-order restaurant platform: digital menus, table orders and payments in seconds.</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#03051a"/><stop offset=".45" stop-color="#0a0f2e"/>
+  <stop offset=".8" stop-color="#16123f"/><stop offset="1" stop-color="#2b1550"/>
+</linearGradient>
+<linearGradient id="tail" x1="1" y1="1" x2="0" y2="0">
+  <stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".25" stop-color="#67e8f9" stop-opacity=".7"/>
+  <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#67e8f9"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f0abfc"/>
+</linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+  <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="round"><rect width="600" height="230" rx="22"/></clipPath><linearGradient id="cardg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1236"/><stop offset="1" stop-color="#1a1145"/></linearGradient></defs>
+<style>
+.tw{animation:tw 4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.spark{transform-box:fill-box;transform-origin:center;animation:spark 3.6s ease-in-out infinite}
+@keyframes spark{0%,100%{transform:scale(.35) rotate(0deg);opacity:.35}50%{transform:scale(1) rotate(45deg);opacity:1}}
+.shoot{opacity:0;animation:shoot 10s ease-in infinite}
+@keyframes shoot{0%{transform:translate(0,0);opacity:0}1.5%{opacity:1}11%{transform:translate(520px,260px);opacity:0}100%{transform:translate(520px,260px);opacity:0}}
+.blink{animation:blinkc 1.1s steps(1) infinite}
+@keyframes blinkc{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.shoot{opacity:0}.cover{display:none}.role.r0{opacity:1!important}}
+</style>
+
+<g clip-path="url(#round)">
+<rect width="600" height="230" fill="url(#cardg)"/>
+<ellipse cx="560" cy="20" rx="160" ry="80" fill="#fde68a" opacity="0.18" filter="url(#blur)"/>
+<circle class="tw" cx="348.0" cy="47.2" r="1.1" fill="#ffffff" style="animation-delay:-2.80s;animation-duration:5.15s"/><circle class="tw" cx="131.0" cy="53.2" r="0.8" fill="#a78bfa" style="animation-delay:-4.15s;animation-duration:3.35s"/><circle class="tw" cx="578.9" cy="19.6" r="0.6" fill="#ffffff" style="animation-delay:-0.53s;animation-duration:5.58s"/><circle class="tw" cx="221.0" cy="108.7" r="0.8" fill="#ffffff" style="animation-delay:-3.82s;animation-duration:4.12s"/><circle class="tw" cx="127.3" cy="99.5" r="0.8" fill="#ffffff" style="animation-delay:-0.66s;animation-duration:5.79s"/><circle class="tw" cx="406.6" cy="151.6" r="0.8" fill="#67e8f9" style="animation-delay:-4.69s;animation-duration:3.42s"/><circle class="tw" cx="49.5" cy="169.3" r="0.9" fill="#ffffff" style="animation-delay:-5.23s;animation-duration:3.37s"/><circle class="tw" cx="60.1" cy="180.6" r="0.8" fill="#ffffff" style="animation-delay:-0.06s;animation-duration:4.76s"/><circle class="tw" cx="94.8" cy="11.7" r="0.6" fill="#ffffff" style="animation-delay:-0.39s;animation-duration:3.10s"/><circle class="tw" cx="409.4" cy="165.7" r="0.8" fill="#f0abfc" style="animation-delay:-2.85s;animation-duration:4.49s"/><circle class="tw" cx="522.5" cy="73.1" r="1.6" fill="#ffffff" style="animation-delay:-4.15s;animation-duration:5.23s"/><circle class="tw" cx="7.5" cy="22.7" r="0.5" fill="#f0abfc" style="animation-delay:-2.07s;animation-duration:6.28s"/><circle class="tw" cx="522.4" cy="190.2" r="0.5" fill="#f0abfc" style="animation-delay:-4.65s;animation-duration:5.74s"/><circle class="tw" cx="473.0" cy="35.2" r="0.6" fill="#ffffff" style="animation-delay:-4.43s;animation-duration:6.07s"/><circle class="tw" cx="268.3" cy="201.5" r="0.6" fill="#ffffff" style="animation-delay:-5.74s;animation-duration:6.04s"/><circle class="tw" cx="203.8" cy="19.0" r="1.1" fill="#fde68a" style="animation-delay:-4.14s;animation-duration:3.90s"/><circle class="tw" cx="38.0" cy="65.9" r="1.6" fill="#ffffff" style="animation-delay:-0.54s;animation-duration:6.25s"/><circle class="tw" cx="152.0" cy="49.4" r="0.5" fill="#fde68a" style="animation-delay:-5.89s;animation-duration:6.10s"/><circle class="tw" cx="192.9" cy="25.2" r="1.3" fill="#ffffff" style="animation-delay:-0.07s;animation-duration:5.03s"/><circle class="tw" cx="511.2" cy="105.9" r="1.1" fill="#ffffff" style="animation-delay:-4.83s;animation-duration:3.45s"/><circle class="tw" cx="165.8" cy="150.6" r="1.1" fill="#f0abfc" style="animation-delay:-3.21s;animation-duration:3.84s"/><circle class="tw" cx="558.7" cy="68.0" r="1.3" fill="#ffffff" style="animation-delay:-5.36s;animation-duration:4.10s"/><circle class="tw" cx="36.2" cy="52.9" r="0.5" fill="#ffffff" style="animation-delay:-0.89s;animation-duration:2.98s"/><circle class="tw" cx="206.8" cy="86.1" r="0.9" fill="#ffffff" style="animation-delay:-4.06s;animation-duration:5.25s"/><circle class="tw" cx="219.7" cy="151.2" r="1.1" fill="#ffffff" style="animation-delay:-0.77s;animation-duration:4.68s"/><circle class="tw" cx="192.5" cy="154.1" r="1.3" fill="#ffffff" style="animation-delay:-1.44s;animation-duration:4.24s"/><circle class="tw" cx="273.3" cy="69.9" r="0.5" fill="#ffffff" style="animation-delay:-0.30s;animation-duration:6.47s"/><circle class="tw" cx="442.0" cy="101.4" r="1.3" fill="#ffffff" style="animation-delay:-1.61s;animation-duration:5.34s"/><circle class="tw" cx="566.9" cy="175.7" r="0.9" fill="#f0abfc" style="animation-delay:-5.53s;animation-duration:2.73s"/><circle class="tw" cx="247.8" cy="104.4" r="0.8" fill="#f0abfc" style="animation-delay:-5.73s;animation-duration:4.45s"/><circle class="tw" cx="480.7" cy="145.1" r="0.5" fill="#ffffff" style="animation-delay:-3.63s;animation-duration:2.98s"/><circle class="tw" cx="55.0" cy="142.7" r="0.9" fill="#ffffff" style="animation-delay:-3.12s;animation-duration:2.79s"/><circle class="tw" cx="282.0" cy="220.5" r="0.5" fill="#ffffff" style="animation-delay:-0.04s;animation-duration:3.93s"/><circle class="tw" cx="385.4" cy="122.0" r="0.6" fill="#ffffff" style="animation-delay:-3.91s;animation-duration:3.19s"/>
+<g transform="translate(220,-10)"><g class="shoot" style="animation-delay:7.3s;animation-duration:12s"><line x1="0" y1="0" x2="-90" y2="-45.0" stroke="url(#tail)" stroke-width="2" stroke-linecap="round"/><circle r="2.2" fill="#fff" filter="url(#glow)"/></g></g>
+<rect x="0" y="0" width="5" height="230" fill="#fde68a"/>
+<g transform="translate(46,52)"><path class="spark" d="M0,-12 Q0,0 12,0 Q0,0 0,12 Q0,0 -12,0 Q0,0 0,-12 Z" fill="#fde68a" style="animation-delay:-2.35s;animation-duration:3.60s"/></g>
+<text x="70" y="64" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="31" font-weight="800" fill="#eef0ff">QR Chef</text>
+<text x="566" y="62" text-anchor="end" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" fill="#fde68a">↗</text>
+<g font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" fill="#c7cdf7"><text x="34" y="116">Scan-to-order restaurant platform: digital menus,</text><text x="34" y="142">table orders and payments in seconds.</text></g>
+<rect x="34" y="182" width="110" height="28" rx="14" fill="#fde68a" fill-opacity=".12" stroke="#fde68a" stroke-opacity=".5"/><text x="89" y="201" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SFMono-Regular','Liberation Mono',monospace" font-size="13.5" fill="#fde68a">Full-Stack</text><rect x="152.0" y="182" width="118" height="28" rx="14" fill="#fde68a" fill-opacity=".12" stroke="#fde68a" stroke-opacity=".5"/><text x="211" y="201" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SFMono-Regular','Liberation Mono',monospace" font-size="13.5" fill="#fde68a">QR Ordering</text><rect x="278.4" y="182" width="93" height="28" rx="14" fill="#fde68a" fill-opacity=".12" stroke="#fde68a" stroke-opacity=".5"/><text x="325" y="201" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SFMono-Regular','Liberation Mono',monospace" font-size="13.5" fill="#fde68a">Payments</text>
+</g>
+<rect x=".75" y=".75" width="598.5" height="228.5" rx="22" fill="none" stroke="#2a2f66" stroke-width="1.5"/>
+
+</svg>
