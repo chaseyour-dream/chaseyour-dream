@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="Featured Projects">
-<title>Featured Projects</title>
-<defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
-<linearGradient id="tl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".8"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="04 · Selected Work">
+<title>04 · Selected Work</title>
+<defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3d6fe8"/><stop offset="1" stop-color="#d9844f"/></linearGradient>
+<linearGradient id="tl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3d6fe8" stop-opacity=".8"/><stop offset="1" stop-color="#d9844f" stop-opacity="0"/></linearGradient></defs>
 <style>
 .tw{animation:tw 4s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
@@ -14,8 +14,8 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.shoot{opacity:0}.cover{display:none}.role.r0{opacity:1!important}}
 </style>
 
-<g transform="translate(22,38)"><path class="spark" d="M0,-14 Q0,0 14,0 Q0,0 0,14 Q0,0 -14,0 Q0,0 0,-14 Z" fill="#8b5cf6" style="animation-delay:-0.00s;animation-duration:4.00s"/></g><g transform="translate(44,20)"><path class="spark" d="M0,-6 Q0,0 6,0 Q0,0 0,6 Q0,0 -6,0 Q0,0 0,-6 Z" fill="#22d3ee" style="animation-delay:-1.50s;animation-duration:3.00s"/></g>
-<text x="58" y="50" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="url(#tg)">Featured Projects</text>
-<rect x="387" y="37" width="803" height="2" rx="1" fill="url(#tl)"/>
-<circle class="tw" cx="507" cy="38" r="3" fill="#22d3ee"/>
+<g transform="translate(22,38)"><path class="spark" d="M0,-14 Q0,0 14,0 Q0,0 0,14 Q0,0 -14,0 Q0,0 0,-14 Z" fill="#3d6fe8" style="animation-delay:-0.00s;animation-duration:4.00s"/></g><g transform="translate(44,20)"><path class="spark" d="M0,-6 Q0,0 6,0 Q0,0 0,6 Q0,0 -6,0 Q0,0 0,-6 Z" fill="#5aa9ff" style="animation-delay:-1.50s;animation-duration:3.00s"/></g>
+<text x="58" y="50" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="url(#tg)">04 · Selected Work</text>
+<rect x="406" y="37" width="784" height="2" rx="1" fill="url(#tl)"/>
+<circle class="tw" cx="526" cy="38" r="3" fill="#5aa9ff"/>
 </svg>

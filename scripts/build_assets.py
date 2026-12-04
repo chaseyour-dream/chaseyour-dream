@@ -21,35 +21,81 @@ PROFILE = {
     "last": "Sharma",
     "roles": [
         "Full-Stack Developer",
-        "Django · DRF · Next.js Engineer",
-        "Building scalable web products",
+        "ICT Helpdesk · UNDP Nepal",
+        "12+ web systems shipped",
     ],
     "location": "Pokhara, Nepal",
     "site": "pariwartansharma.com.np",
     "chips": ["Python", "Django", "DRF", "React", "Next.js", "Laravel"],
 }
 
+# slug, title, accent, description, tags
 PROJECTS = [
-    ("voluntoru", "Voluntoru", "#67e8f9",
-     "Moderated community platform bridging skilled talent, companies and impactful events.",
-     ["Django REST", "Next.js", "Moderation"]),
     ("qrchef", "QR Chef", "#fde68a",
-     "Scan-to-order restaurant platform: digital menus, table orders and payments in seconds.",
-     ["Full-Stack", "QR Ordering", "Payments"]),
-    ("kk", "KK Engineering", "#f0abfc",
-     "Consultancy management system with file management, accounting and staff tracking.",
-     ["Django", "TypeScript", "Live"]),
-    ("kittaghar", "Kitta Ghar", "#a78bfa",
-     "Real-estate platform for listing, discovering and renting property across Nepal.",
-     ["Python", "Django", "Real Estate"]),
+     "Room QR ordering, eSewa payments and one consolidated bill for a lodge in Sarangkot. Published on Zenodo.",
+     ["Django", "eSewa", "Grade A"]),
+    ("kk", "KK Engineering", "#8ec5ff",
+     "File management, file tracking and staff tracking web app for an engineering consultancy.",
+     ["Django", "Live", "Client"]),
+    ("kkaudit", "KK Audit & Accounting", "#a9b8ff",
+     "Custom audit and accounting suite: bill automation, income and expense tracking, charts.",
+     ["Django", "Accounting", "Client"]),
+    ("dean", "DEAN Nepal Registration", "#f5b98d",
+     "Laravel membership registration with automatic ID-card generation and email delivery.",
+     ["Laravel", "PHP", "Client"]),
+    ("aadar", "Aadar Engineering", "#9fe3c8",
+     "CMS website plus customised accounting software for content and financial records.",
+     ["CMS", "Accounting", "Client"]),
+    ("voluntoru", "Voluntoru", "#c9d6f2",
+     "Moderated community platform connecting skilled talent, companies and impactful events.",
+     ["Django REST", "Next.js", "Open source"]),
+]
+
+EXPERIENCE = [
+    ("Oct 2026 – Now", "ICT Helpdesk Personnel", "UNDP · via Elite Network & Communication",
+     "IT infrastructure, networking and hardware support across 20+ endpoints at >98% uptime.", "#8ec5ff"),
+    ("Jan 2024 – Now", "Full-Stack Developer", "Freelance",
+     "12+ web platforms and accounting systems for 8+ clients; 40+ REST endpoints, DNS, SSL, tuning.", "#fde68a"),
+    ("Feb – May 2026", "Full-Stack Developer Intern", "Proforma Digital Solutions",
+     "Backend logic and React UI for 5 commercial platforms; API testing over 10+ modules. Grade A.", "#f5b98d"),
+    ("2021 – 2026", "Bachelor in Information Management", "Tribhuvan University · Janapriya Multiple Campus",
+     "CGPA 3.84 / 4.00 · National Rank 2 in Semester III (SGPA 3.99).", "#a9b8ff"),
+]
+
+AWARDS = [
+    ("National Rank 2", "TU BIM Semester III examination", "#fde68a"),
+    ("Hult Prize Global Summit", "Represented Nepal · Bangkok, Jun 2024", "#8ec5ff"),
+    ("Hult Prize OnCampus Winner", "Hult Prize Foundation · Feb 2024", "#a9b8ff"),
+    ("JCI Big Idea Winner", "Team BrewCycle · 1st Runner-Up NTHMC", "#9fe3c8"),
+    ("Leo of the Year", "Leo Club of Pokhara Silver Mountains · 2025", "#f5b98d"),
+    ("Skill Hackathon Winner", "Informatics College Pokhara · 2021", "#c9d6f2"),
+]
+
+LEADERSHIP = [
+    ("Blood Donation Committee Chair", "Leo Multiple District 325 Nepal", "2026 – now"),
+    ("Club President", "Leo Club of Pokhara Silver Mountains · 85+ members, 30 programmes", "2025 – 26"),
+    ("Campus Director", "Hult Prize at Janapriya Multiple Campus · 1000+ students", "2024 – 25"),
+    ("College Representative", "Code for Change Pokhara · workshops & hackathons", "2024 – 25"),
+]
+
+IMPACT = [
+    ("12+", "web systems shipped"), ("8+", "clients served"), ("40+", "REST endpoints"),
+    ("3.84", "CGPA · Rank 2 in Nepal"), ("20+", "endpoints supported"), ("2", "Zenodo publications"),
+]
+
+TOOLKIT = [
+    ("Languages", ["Python", "JavaScript", "PHP", "Java", "C", "SQL", "HTML5", "CSS3"]),
+    ("Frameworks", ["Django", "Django REST", "React", "Next.js", "Laravel", "Bootstrap"]),
+    ("Data", ["PostgreSQL", "MySQL", "SQLite", "NumPy", "Pandas", "Matplotlib"]),
+    ("Infra & Ops", ["Git", "Web hosting", "DNS", "SSL/TLS", "Networking", "Endpoint support"]),
 ]
 
 # ───────────────────────────── palette ──────────────────────────────
 P = {
-    "sky0": "#03051a", "sky1": "#0a0f2e", "sky2": "#16123f", "sky3": "#2b1550",
-    "cyan": "#67e8f9", "violet": "#a78bfa", "pink": "#f0abfc", "gold": "#fde68a",
-    "text": "#eef0ff", "soft": "#c7cdf7", "muted": "#8b93c9",
-    "card": "#0b1030", "line": "#2a2f66", "maroon": "#7a2e4f",
+    "sky0": "#030716", "sky1": "#081330", "sky2": "#11204d", "sky3": "#24365f",
+    "cyan": "#8ec5ff", "violet": "#a9b8ff", "pink": "#f5b98d", "gold": "#fde68a",
+    "text": "#f2f6ff", "soft": "#c9d6f2", "muted": "#8a9cc4",
+    "card": "#0a1330", "line": "#26386e", "maroon": "#7a4a3a",
 }
 SANS = "'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif"
 MONO = "'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SFMono-Regular','Liberation Mono',monospace"
@@ -268,7 +314,7 @@ def developer():
 
 
 # ────────────────────────────── header ───────────────────────────────
-def mountains(back_fill, front_fill, snow="#c9c7ff"):
+def mountains(back_fill, front_fill, snow="#d6e4ff"):
     back = ("M0,425 L0,388 L70,372 L130,384 L200,364 L270,380 L340,356 L410,372 L470,346 L520,330 "
             "L560,300 L600,262 L628,232 L640,220 L648,232 L656,214 L672,240 L700,270 L740,290 L790,280 "
             "L850,305 L920,292 L990,318 L1060,300 L1130,326 L1200,312 L1200,425 Z")
@@ -287,7 +333,7 @@ def header():
     rng = random.Random(7)
     dd, dcss, dbody = moon_photo()
     fcss, fall = falling(rng, 55, W, H)
-    back, cap, front, mtn = mountains("url(#mback)", "#080920")
+    back, cap, front, mtn = mountains("url(#mback)", "#060a1c")
     roles = "".join(
         f'<text class="role r{i}" x="72" y="296" style="animation-delay:{i * 3}s" font-family="{SANS}" font-size="28" '
         f'font-weight="600" fill="{P["text"]}"><tspan fill="{P["cyan"]}" font-family="{MONO}">&gt;</tspan> {escape(r)}</text>'
@@ -296,7 +342,7 @@ def header():
     x, chips = 72, ""
     for c in PROFILE["chips"]:
         cw = len(c) * 8.6 + 28
-        chips += (f'<rect x="{x}" y="350" width="{cw:.0f}" height="30" rx="15" fill="#0d1238" fill-opacity=".85" stroke="{P["line"]}"/>'
+        chips += (f'<rect x="{x}" y="350" width="{cw:.0f}" height="30" rx="15" fill="#0c1838" fill-opacity=".85" stroke="{P["line"]}"/>'
                   f'<text x="{x + cw / 2:.0f}" y="370" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{P["soft"]}">{escape(c)}</text>')
         x += cw + 10
     shimmer = "".join(
@@ -315,8 +361,8 @@ def header():
 <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="72" y1="0" x2="560" y2="0">
   <stop offset="0" stop-color="{P['cyan']}"/><stop offset=".55" stop-color="{P['violet']}"/><stop offset="1" stop-color="{P['pink']}"/>
 </linearGradient>
-<linearGradient id="mback" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2366"/><stop offset="1" stop-color="#120f35"/></linearGradient>
-<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141243"/><stop offset="1" stop-color="#05061a"/></linearGradient>
+<linearGradient id="mback" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2b5e"/><stop offset="1" stop-color="#0c1433"/></linearGradient>
+<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1a44"/><stop offset="1" stop-color="#05061a"/></linearGradient>
 <clipPath id="lakeclip"><rect x="0" y="425" width="{W}" height="{H - 425}"/></clipPath>"""
     css = dcss + fcss + """
 .role{opacity:0;animation:role 9s ease-in-out infinite}
@@ -327,14 +373,14 @@ def header():
     body = f"""
 <g clip-path="url(#round)">
 <rect width="{W}" height="{H}" fill="url(#sky)"/>
-{nebula([(280, 120, 260, 130, '#6d28d9', .30), (960, 110, 240, 120, '#0891b2', .22), (700, 360, 320, 90, '#9d174d', .25), (80, 420, 200, 80, '#4338ca', .25)])}
+{nebula([(280, 120, 260, 130, '#2b4bb8', .30), (960, 110, 240, 120, '#1e6fb8', .22), (700, 360, 320, 90, '#8a5a3c', .25), (80, 420, 200, 80, '#23409a', .25)])}
 {stars(rng, 170, W, 420)}
 {constellation}
 {sparkle(560, 40, 6, P['gold'], .3)}{sparkle(760, 150, 8, '#fff', 1.4)}{sparkle(40, 220, 5, P['cyan'], 2.2)}{sparkle(1160, 60, 7, P['pink'], .9)}
 {shooting([(80, 20, 0.5, 9, 140), (430, -10, 3.5, 11, 110), (700, 30, 6.5, 10, 160), (250, 120, 8.2, 12, 90)])}
 {mtn}
 <rect x="0" y="425" width="{W}" height="{H - 425}" fill="url(#lake)"/>
-<g clip-path="url(#lakeclip)" opacity=".22"><g transform="translate(0,850) scale(1,-1)"><path d="{back}" fill="#3a3290"/><path d="{cap}" fill="#c9c7ff"/></g></g>
+<g clip-path="url(#lakeclip)" opacity=".22"><g transform="translate(0,850) scale(1,-1)"><path d="{back}" fill="#2a3f88"/><path d="{cap}" fill="#d6e4ff"/></g></g>
 {shimmer}
 {fall}
 <!-- text -->
@@ -412,10 +458,10 @@ def terminal():
         [("$ ", C), ("cat ", T), ("about_me.py", A)],
         [("class ", K), ("Pariwartan", C), ("(", M), ("FullStackDeveloper", C), ("):", M)],
         attr("home", "Pokhara, Nepal"),
+        attr("degree", "BIM · TU · CGPA 3.84 · Rank 2"),
+        attr("now", "ICT Helpdesk @ UNDP + freelance dev"),
         attr("backend", ["Python", "Django", "DRF", "Laravel"]),
-        attr("frontend", ["React", "Next.js", "TypeScript", "Tailwind"]),
-        attr("shipped", ["Voluntoru", "QR Chef", "KK Engineering", "Kitta Ghar"]),
-        attr("currently", "Building scalable, real-world web apps"),
+        attr("frontend", ["React", "Next.js", "JavaScript"]),
         attr("motto", "Chase your dream. Then ship it."),
         [(">>> ", C), ("Pariwartan", C), ("().", M), ("say_hi", A), ("()", M)],
         [("'Namaste! Let us build something that lights up the sky.'", G)],
@@ -453,7 +499,7 @@ def terminal():
     body = f"""
 <g clip-path="url(#round)">
 <rect width="{W}" height="{H}" fill="url(#sky)"/>
-{nebula([(200, 200, 200, 160, '#6d28d9', .45), (1080, 400, 240, 90, '#0891b2', .3)])}
+{nebula([(200, 200, 200, 160, '#2b4bb8', .45), (1080, 400, 240, 90, '#1e6fb8', .3)])}
 {stars(rng, 90, W, H - 6)}
 {shooting([(60, -10, 1.5, 12, 120), (720, -20, 7.0, 13, 150)])}
 <!-- portrait -->
@@ -466,7 +512,7 @@ def terminal():
 <text x="200" y="426" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{P['muted']}">Full-Stack Developer · <tspan fill="{P['pink']}">{PROFILE['location'].split(',')[0]}</tspan></text>
 <!-- terminal -->
 <rect x="{WX}" y="{WY}" width="{WW}" height="{WH}" rx="16" fill="{P['card']}" stroke="{P['line']}" stroke-width="1.5"/>
-<path d="M{WX},{WY + 16} a16,16 0 0 1 16,-16 h{WW - 32} a16,16 0 0 1 16,16 v16 h-{WW} Z" fill="#11173f"/>
+<path d="M{WX},{WY + 16} a16,16 0 0 1 16,-16 h{WW - 32} a16,16 0 0 1 16,16 v16 h-{WW} Z" fill="#0f1b45"/>
 <circle cx="{WX + 28}" cy="{WY + 17}" r="6.5" fill="#ff6b81"/><circle cx="{WX + 50}" cy="{WY + 17}" r="6.5" fill="{P['gold']}"/><circle cx="{WX + 72}" cy="{WY + 17}" r="6.5" fill="#86efac"/>
 <text x="{WX + WW / 2}" y="{WY + 22}" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{P['muted']}">pariwartan@pokhara: ~/about</text>
 <g font-family="{MONO}" font-size="{FS}">{''.join(rows)}</g>
@@ -483,13 +529,13 @@ def terminal():
 def title(text):
     W, H = 1200, 72
     tw = len(text) * 19 + 64
-    defs = f"""<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
-<linearGradient id="tl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".8"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></linearGradient>"""
+    defs = f"""<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3d6fe8"/><stop offset="1" stop-color="#d9844f"/></linearGradient>
+<linearGradient id="tl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3d6fe8" stop-opacity=".8"/><stop offset="1" stop-color="#d9844f" stop-opacity="0"/></linearGradient>"""
     body = f"""
-{sparkle(22, 38, 14, '#8b5cf6', 0, 4)}{sparkle(44, 20, 6, '#22d3ee', 1.5, 3)}
+{sparkle(22, 38, 14, '#3d6fe8', 0, 4)}{sparkle(44, 20, 6, '#5aa9ff', 1.5, 3)}
 <text x="58" y="50" font-family="{SANS}" font-size="34" font-weight="800" fill="url(#tg)">{escape(text)}</text>
 <rect x="{tw}" y="37" width="{W - tw - 10}" height="2" rx="1" fill="url(#tl)"/>
-<circle class="tw" cx="{tw + 120}" cy="38" r="3" fill="#22d3ee"/>"""
+<circle class="tw" cx="{tw + 120}" cy="38" r="3" fill="#5aa9ff"/>"""
     return svg(W, H, defs, "", body, text)
 
 
@@ -505,7 +551,7 @@ def project(slug, name, accent, desc, tags, seed):
         chips += (f'<rect x="{x}" y="182" width="{cw:.0f}" height="28" rx="14" fill="{accent}" fill-opacity=".12" stroke="{accent}" stroke-opacity=".5"/>'
                   f'<text x="{x + cw / 2:.0f}" y="201" text-anchor="middle" font-family="{MONO}" font-size="13.5" fill="{accent}">{escape(t)}</text>')
         x += cw + 8
-    defs = sky_defs(W, H, "") + f"""<linearGradient id="cardg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1236"/><stop offset="1" stop-color="#1a1145"/></linearGradient>"""
+    defs = sky_defs(W, H, "") + f"""<linearGradient id="cardg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1638"/><stop offset="1" stop-color="#14224f"/></linearGradient>"""
     body = f"""
 <g clip-path="url(#round)">
 <rect width="{W}" height="{H}" fill="url(#cardg)"/>
@@ -529,14 +575,14 @@ def footer():
     W, H = 1200, 260
     rng = random.Random(23)
     fcss, fall = falling(rng, 35, W, H, "fall2", 30)
-    defs = sky_defs(W, H) + """<linearGradient id="fm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2366"/><stop offset="1" stop-color="#120f35"/></linearGradient>"""
+    defs = sky_defs(W, H) + """<linearGradient id="fm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2b5e"/><stop offset="1" stop-color="#0c1433"/></linearGradient>"""
     body = f"""
 <g clip-path="url(#round)">
 <rect width="{W}" height="{H}" fill="url(#sky)"/>
-{nebula([(600, 230, 420, 90, '#9d174d', .3), (200, 60, 200, 80, '#6d28d9', .3)])}
+{nebula([(600, 230, 420, 90, '#8a5a3c', .3), (200, 60, 200, 80, '#2b4bb8', .3)])}
 {stars(rng, 110, W, 230)}
 {shooting([(120, -10, 1, 9, 130), (640, -20, 5, 10, 150)])}
-<g transform="translate(0,96) scale(1,.38)">{mountains('url(#fm)', '#080920')[3]}</g>
+<g transform="translate(0,96) scale(1,.38)">{mountains('url(#fm)', '#060a1c')[3]}</g>
 <rect x="0" y="255" width="{W}" height="5" fill="url(#bar)"/>
 {fall}
 <text x="{W / 2}" y="92" text-anchor="middle" font-family="{SANS}" font-size="36" font-weight="800" fill="{P['text']}">Thanks for stopping by <tspan fill="{P['gold']}">✦</tspan></text>
@@ -553,8 +599,106 @@ def avatar_only():
     rng = random.Random(5)
     defs = sky_defs(W, H) + dd
     body = f"""<g clip-path="url(#round)"><rect width="{W}" height="{H}" fill="url(#sky)"/>
-{nebula([(200, 140, 160, 120, '#6d28d9', .3)])}{stars(rng, 50, W, H)}{dbody}</g>"""
+{nebula([(200, 140, 160, 120, '#2b4bb8', .3)])}{stars(rng, 50, W, H)}{dbody}</g>"""
     return svg(W, H, defs, dcss, body, "Animated developer avatar")
+
+
+# ─────────────────────────── CV sections ────────────────────────────
+def panel(W, H, seed, inner, label, css="", extra_defs=""):
+    """Shared night-sky card used by every CV section."""
+    rng = random.Random(seed)
+    body = f"""
+<g clip-path="url(#round)">
+<rect width="{W}" height="{H}" fill="url(#sky)"/>
+{nebula([(W * .15, 40, 260, 90, '#2b4bb8', .35), (W * .85, H - 30, 280, 90, '#1e6fb8', .28)])}
+{stars(rng, int(W * H / 5200), W, H - 6)}
+{shooting([(rng.uniform(80, W * .6), -10, round(rng.uniform(0, 7), 1), 12, 120)])}
+{inner}
+</g>
+<rect x=".75" y=".75" width="{W - 1.5}" height="{H - 1.5}" rx="22" fill="none" stroke="{P['line']}" stroke-width="1.5"/>"""
+    rise = (".rise{opacity:0;animation:rise 1s ease-out forwards}"
+            "@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}"
+            ".pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}"
+            "@keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.6);opacity:.35}}"
+            "@media (prefers-reduced-motion:reduce){.rise{opacity:1}}")
+    defs = sky_defs(W, H) + f"""<linearGradient id="num" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="{P['text']}"/><stop offset=".5" stop-color="{P['cyan']}"/><stop offset="1" stop-color="{P['gold']}"/></linearGradient>""" + extra_defs
+    return svg(W, H, defs, rise + css, body, label)
+
+
+def impact():
+    W, H, n = 1200, 180, len(IMPACT)
+    gap, x0 = 14, 30
+    tw = (W - 2 * x0 - gap * (n - 1)) / n
+    tiles = ""
+    for i, (num, lab) in enumerate(IMPACT):
+        x = x0 + i * (tw + gap)
+        tiles += (f'<g class="rise" style="animation-delay:{i * .15:.2f}s">'
+                  f'<rect x="{x:.0f}" y="28" width="{tw:.0f}" height="124" rx="16" fill="{P["card"]}" fill-opacity=".82" stroke="{P["line"]}"/>'
+                  f'<text x="{x + tw / 2:.0f}" y="94" text-anchor="middle" font-family="{SANS}" font-size="48" font-weight="800" fill="url(#num)">{escape(num)}</text>'
+                  f'<text x="{x + tw / 2:.0f}" y="126" text-anchor="middle" font-family="{SANS}" font-size="15" fill="{P["soft"]}">{escape(lab)}</text></g>')
+    return panel(W, H, 31, tiles, "Impact: " + ", ".join(f"{a} {b}" for a, b in IMPACT))
+
+
+def timeline():
+    W, row = 1200, 122
+    H = 44 + row * len(EXPERIENCE)
+    items = f'<rect x="78" y="44" width="2" height="{row * (len(EXPERIENCE) - 1) + 8}" fill="{P["line"]}"/>'
+    for i, (when, role, org, desc, c) in enumerate(EXPERIENCE):
+        y = 60 + i * row
+        edu = i == len(EXPERIENCE) - 1
+        items += (f'<g class="rise" style="animation-delay:{i * .25:.2f}s">'
+                  f'<circle class="pulse" cx="79" cy="{y}" r="9" fill="{c}" opacity=".5"/>'
+                  f'<circle cx="79" cy="{y}" r="{7 if not edu else 8}" fill="{c}" stroke="{P["sky1"]}" stroke-width="3"/>'
+                  f'<text x="112" y="{y + 7}" font-family="{SANS}" font-size="25" font-weight="800" fill="{P["text"]}">{escape(role)}</text>'
+                  f'<text x="{W - 50}" y="{y + 6}" text-anchor="end" font-family="{MONO}" font-size="15" fill="{c}">{escape(when)}</text>'
+                  f'<text x="112" y="{y + 36}" font-family="{SANS}" font-size="17" font-weight="600" fill="{c}">{escape(org)}</text>'
+                  f'<text x="112" y="{y + 64}" font-family="{SANS}" font-size="17" fill="{P["soft"]}">{escape(desc)}</text></g>')
+    return panel(W, H, 41, items, "Experience and education: " + "; ".join(f"{r}, {o} ({w})" for w, r, o, _, _ in EXPERIENCE))
+
+
+def toolkit():
+    W, row = 1200, 66
+    H = 34 + row * len(TOOLKIT)
+    rows = ""
+    accents = [P["cyan"], P["gold"], P["violet"], P["pink"]]
+    for i, (lab, items) in enumerate(TOOLKIT):
+        y, c = 40 + i * row, accents[i % len(accents)]
+        rows += f'<text x="44" y="{y + 26}" font-family="{MONO}" font-size="16" font-weight="700" fill="{c}">{escape(lab)}</text>'
+        x = 240
+        for j, it in enumerate(items):
+            cw = len(it) * 9.4 + 32
+            rows += (f'<g class="rise" style="animation-delay:{(i * 6 + j) * .05:.2f}s">'
+                     f'<rect x="{x:.0f}" y="{y}" width="{cw:.0f}" height="38" rx="19" fill="{c}" fill-opacity=".1" stroke="{c}" stroke-opacity=".45"/>'
+                     f'<text x="{x + cw / 2:.0f}" y="{y + 25}" text-anchor="middle" font-family="{MONO}" font-size="15.5" fill="{P["text"]}">{escape(it)}</text></g>')
+            x += cw + 10
+    return panel(W, H, 51, rows, "Toolkit: " + "; ".join(f"{a}: {', '.join(b)}" for a, b in TOOLKIT))
+
+
+def recognition():
+    W = 1200
+    H = 96 + max(len(AWARDS) * 62, len(LEADERSHIP) * 92)
+    L = (f'<text x="44" y="58" font-family="{MONO}" font-size="16" font-weight="700" fill="{P["gold"]}" letter-spacing="2">HONOURS &amp; AWARDS</text>'
+         f'<text x="640" y="58" font-family="{MONO}" font-size="16" font-weight="700" fill="{P["cyan"]}" letter-spacing="2">LEADERSHIP</text>'
+         f'<rect x="610" y="40" width="1.5" height="{H - 70}" fill="{P["line"]}"/>')
+    for i, (t, sub, c) in enumerate(AWARDS):
+        y = 100 + i * 62
+        L += (f'<g class="rise" style="animation-delay:{i * .12:.2f}s">{sparkle(56, y - 6, 10, c, i * .5)}'
+              f'<text x="80" y="{y}" font-family="{SANS}" font-size="20" font-weight="800" fill="{P["text"]}">{escape(t)}</text>'
+              f'<text x="80" y="{y + 24}" font-family="{SANS}" font-size="15" fill="{P["soft"]}">{escape(sub)}</text></g>')
+    for i, (t, org, when) in enumerate(LEADERSHIP):
+        y = 100 + i * 92
+        L += (f'<g class="rise" style="animation-delay:{.3 + i * .15:.2f}s">'
+              f'<rect x="640" y="{y - 22}" width="4" height="56" rx="2" fill="{P["cyan"]}"/>'
+              f'<text x="660" y="{y}" font-family="{SANS}" font-size="20" font-weight="800" fill="{P["text"]}">{escape(t)}</text>'
+              f'<text x="{W - 44}" y="{y}" text-anchor="end" font-family="{MONO}" font-size="14" fill="{P["cyan"]}">{escape(when)}</text>'
+              f'<text x="660" y="{y + 26}" font-family="{SANS}" font-size="15" fill="{P["soft"]}">{escape(org)}</text></g>')
+    return panel(W, H, 61, L, "Honours: " + "; ".join(a[0] for a in AWARDS) + ". Leadership: " + "; ".join(l[0] for l in LEADERSHIP))
+
+
+TITLES = [("about", "01 · About Me"), ("impact", "02 · Impact"), ("journey", "03 · Experience & Education"),
+          ("projects", "04 · Selected Work"), ("stack", "05 · Toolkit"), ("recognition", "06 · Recognition & Leadership"),
+          ("publications", "07 · Publications"), ("stats", "08 · GitHub Constellation"), ("connect", "09 · Let's Connect")]
 
 
 def main():
@@ -563,11 +707,14 @@ def main():
     files = {
         "header.svg": header(),
         "about.svg": terminal(),
+        "impact.svg": impact(),
+        "journey.svg": timeline(),
+        "toolkit.svg": toolkit(),
+        "recognition.svg": recognition(),
         "footer.svg": footer(),
         "developer.svg": avatar_only(),
     }
-    for slug, t in [("about", "About Me"), ("stack", "Tech Stack"), ("projects", "Featured Projects"),
-                    ("stats", "GitHub Constellation"), ("connect", "Let's Connect")]:
+    for slug, t in TITLES:
         files[f"titles/{slug}.svg"] = title(t)
     for i, (slug, *rest) in enumerate(PROJECTS):
         files[f"projects/{slug}.svg"] = project(slug, *rest, seed=100 + i)

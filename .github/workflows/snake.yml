@@ -19,8 +19,8 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           # night-sky palette: empty days are deep navy, busy days glow toward pink
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#fde68a&color_dots=#11173f,#2b2f6b,#5b4bb8,#a78bfa,#f0abfc
-            dist/snake-light.svg?color_snake=#7c3aed&color_dots=#eef0ff,#c7cdf7,#a78bfa,#7c3aed,#4c1d95
+            dist/snake-dark.svg?palette=github-dark&color_snake=#fde68a&color_dots=#0f1b45,#1f3a7a,#3d6fe8,#8ec5ff,#f5b98d
+            dist/snake-light.svg?color_snake=#d9844f&color_dots=#eef3ff,#c9d6f2,#8ec5ff,#3d6fe8,#1d2b5e
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
